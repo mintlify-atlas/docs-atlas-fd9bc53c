@@ -1,0 +1,57 @@
+{
+  "projectType": "saas",
+  "projectName": "The Last of Us Intro Creator",
+  "projectDescription": "A web service that generates custom intro videos styled after The Last of Us, delivered via email in SD, HD, or 4K resolution.",
+  "theme": "almond",
+  "primaryColor": "#7a9b76",
+  "lightColor": "#a8c5a3",
+  "darkColor": "#4a5e47",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "features/customization",
+          "features/resolutions",
+          "features/delivery"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "guides/first-video",
+          "guides/best-practices",
+          "guides/troubleshooting"
+        ]
+      },
+      {
+        "group": "Support",
+        "pages": [
+          "support/faq",
+          "support/contact"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Custom title text (top, middle, bottom)",
+    "Multiple resolution options (SD, HD, 4K)",
+    "Email delivery of generated videos",
+    "The Last of Us themed intro videos"
+  ],
+  "publicApiSurface": [
+    "Web form at gostargazer.com/the-last-of-us/",
+    "Title Top input field",
+    "Title Middle input field",
+    "Title Bottom input field",
+    "Email Address input field",
+    "Resolution selector (SD/HD/4K)"
+  ]
+}
